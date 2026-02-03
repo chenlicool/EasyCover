@@ -1,0 +1,86 @@
+{
+  "meta": {
+    "name": "easycover",
+    "version": "0.1.0",
+    "generatedAt": "2026-02-03",
+    "spec": "DTCG-like"
+  },
+  "color": {
+    "primary": { "value": "#635BFF", "type": "color" },
+    "primaryHover": { "value": "#533AFD", "type": "color" },
+    "secondary": { "value": "#0A2540", "type": "color" },
+    "accent": { "value": "#00D4FF", "type": "color" },
+    "background": { "value": "#FFFFFF", "type": "color" },
+    "foreground": { "value": "#0A2540", "type": "color" },
+    "muted": { "value": "#F6F9FC", "type": "color" },
+    "mutedForeground": { "value": "#425466", "type": "color" },
+    "border": { "value": "#E6EBF1", "type": "color" },
+    "input": { "value": "#FFFFFF", "type": "color" },
+    "ring": { "value": "#635BFF", "type": "color" },
+    "destructive": { "value": "#C54647", "type": "color" },
+    "brandPrimary": { "value": "#635BFF", "type": "color" },
+    "neutral": {
+      "50": { "value": "#F6F9FC", "type": "color" },
+      "100": { "value": "#E6EBF1", "type": "color" },
+      "200": { "value": "#C1C9D2", "type": "color" },
+      "500": { "value": "#425466", "type": "color" },
+      "700": { "value": "#273444", "type": "color" },
+      "900": { "value": "#0A2540", "type": "color" }
+    }
+  },
+  "font": {
+    "family": {
+      "sans": {
+        "value": "sohne-var, \"SF Pro Display\", \"Helvetica Neue\", \"Arial\", sans-serif",
+        "type": "fontFamily"
+      }
+    },
+    "size": {
+      "display": { "value": "72px", "type": "fontSize" },
+      "h1": { "value": "48px", "type": "fontSize" },
+      "h2": { "value": "36px", "type": "fontSize" },
+      "h3": { "value": "30px", "type": "fontSize" },
+      "bodyM": { "value": "16px", "type": "fontSize" },
+      "bodyS": { "value": "14px", "type": "fontSize" }
+    },
+    "lineHeight": {
+      "display": { "value": "1.1", "type": "lineHeight" },
+      "h1": { "value": "1.2", "type": "lineHeight" },
+      "h2": { "value": "1.3", "type": "lineHeight" },
+      "h3": { "value": "1.3", "type": "lineHeight" },
+      "bodyM": { "value": "1.6", "type": "lineHeight" },
+      "bodyS": { "value": "1.6", "type": "lineHeight" }
+    },
+    "letterSpacing": {
+      "display": { "value": "-0.02em", "type": "letterSpacing" },
+      "h1": { "value": "-0.01em", "type": "letterSpacing" },
+      "h2": { "value": "-0.01em", "type": "letterSpacing" },
+      "h3": { "value": "0em", "type": "letterSpacing" },
+      "bodyM": { "value": "0em", "type": "letterSpacing" },
+      "bodyS": { "value": "0em", "type": "letterSpacing" }
+    }
+  },
+  "spacing": {
+    "xs": { "value": "4px", "type": "spacing" },
+    "s": { "value": "8px", "type": "spacing" },
+    "m": { "value": "16px", "type": "spacing" },
+    "l": { "value": "24px", "type": "spacing" },
+    "section": { "value": "64px", "type": "spacing" }
+  },
+  "radius": {
+    "sm": { "value": "4px", "type": "radius" },
+    "main": { "value": "8px", "type": "radius" },
+    "lg": { "value": "12px", "type": "radius" }
+  },
+  "shadow": {
+    "sm": { "value": "0 2px 5px rgba(0, 0, 0, 0.05)", "type": "shadow" },
+    "md": { "value": "0 6px 12px -2px rgba(50, 50, 93, 0.25)", "type": "shadow" },
+    "lg": { "value": "0 30px 60px -12px rgba(50, 50, 93, 0.25)", "type": "shadow" }
+  },
+  "illustration": {
+    "style": {
+      "value": "Isometric + abstract geometry, bright gradients, fine lines, multi-layer shadows, professional and futuristic mood.",
+      "type": "string"
+    }
+  }
+}

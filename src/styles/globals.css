@@ -1,0 +1,23 @@
+@import "../../tokens/design-tokens.css";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-family-sans);
+  background: var(--color-background);
+  color: var(--color-foreground);
+}
+
+a {
+  color: var(--color-primary);
+}
